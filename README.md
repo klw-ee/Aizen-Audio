@@ -45,6 +45,10 @@ Rest the mouse on any control and a short hint tells you what it does.
 - The glitch key picker and soundboard hotkeys are optional; hotkeys work only when you set them.
 - Keep the app in a folder you can write to, such as `Documents\Aizen` or `Desktop\Aizen`.
 
+## Community
+
+Join the Discord server: https://discord.gg/x6
+
 ## Verification
 
 The current build is `Aizen.exe` (1,537,536 bytes).
@@ -74,3 +78,4 @@ Aizen is distributed under the MIT License. See [LICENSE](LICENSE).
 - شغّل البرنامج، الصق المفتاح، واضغط **Activate**.
 - اختر المايك والسماعات، وفي Discord أو اللعبة اختر **What U Hear (VB-Audio Virtual Cable)** كجهاز إدخال.
 - لا يحتاج تثبيت، ولا يضيف نفسه لبدء التشغيل، ولا ينشئ مهام مجدولة.
+- سيرفر الديسكورد: https://discord.gg/x6
