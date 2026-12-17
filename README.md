@@ -23,7 +23,7 @@
 
 ## Download
 
-Download the latest **Aizen.exe** from the [Releases](../../releases/latest) page.
+Download the latest **Aizen.exe** from the [Releases](https://github.com/klw-ee/Aizen-Audio/releases/latest) page.
 
 Only `Aizen.exe` is needed. There is no installer.
 
