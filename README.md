@@ -76,6 +76,6 @@ Aizen is distributed under the MIT License. See [LICENSE](LICENSE).
 - يحتاج مفتاح ترخيص مخصص لجهازك.
 - حمّل `Aizen.exe` من صفحة **Releases**.
 - شغّل البرنامج، الصق المفتاح، واضغط **Activate**.
-- اختر المايك والسماعات، وفي Discord أو اللعبة اختر **What U Hear (VB-Audio Virtual Cable)** كجهاز إدخال.
+- اختر المايك والسماعات، وفي Discord أو اللعبة اختر ** (VB-Audio Virtual Cable)** كجهاز إدخال.
 - لا يحتاج تثبيت، ولا يضيف نفسه لبدء التشغيل، ولا ينشئ مهام مجدولة.
 - سيرفر الديسكورد: https://discord.gg/x6
