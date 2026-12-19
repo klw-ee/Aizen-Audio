@@ -37,6 +37,88 @@ Only `Aizen.exe` is needed. There is no installer.
 
 Rest the mouse on any control and a short hint tells you what it does.
 
+## Interface guide
+
+The pictures below explain every part of the app. Click any image to open it full size.
+
+### Top bar
+
+Tone window, soundboard, saved setups, save as, delete setup, settings, minimise and close.
+
+![Top bar](docs/guide/01-top-bar.png)
+
+### Audio routing
+
+Pick your microphone and your speakers or headphones, turn noise isolation on or off, and choose how hard it cuts.
+
+![Audio routing](docs/guide/02-audio-routing.png)
+
+### Acoustic environment
+
+15 rooms to choose from, how much echo, microphone level, and what gets the echo: your voice, sound clips or the program.
+
+![Acoustic environment](docs/guide/03-acoustic-environment.png)
+
+### Voice mask
+
+18 X-Fi masks and 24 Aizen masks, with pitch, size, voice changer, speed and the glitch key.
+
+![Voice mask](docs/guide/04-voice-mask.png)
+
+### Tone
+
+The tone pad, how hard vocal isolation cuts, low/mid/high lift, and the vocal output level.
+
+![Tone](docs/guide/05-tone.png)
+
+### Graphic equalizer
+
+7 bands from 125 Hz to 8 kHz, presets, bass boost, overall level, and what gets the EQ.
+
+![Graphic equalizer](docs/guide/06-graphic-equalizer.png)
+
+### Sound clip
+
+Paste a link or open a sound file, then control position, volume, speed, pitch and where it is sent.
+
+![Sound clip](docs/guide/07-sound-clip.png)
+
+### Soundboard
+
+12 pads, your sound files, trim, rename, and a key for each pad that plays in any program.
+
+![Soundboard](docs/guide/08-soundboard.png)
+
+### Recorder
+
+Record your voice, what you hear, or both. Grab the last 1 minute, cut, trim and add fades.
+
+![Recorder](docs/guide/09-recorder.png)
+
+### Program on the mic
+
+Pick a running game or app, set its level, and choose whether only you hear it or it goes to the mic.
+
+![Program on the mic](docs/guide/10-program-on-the-mic.png)
+
+### Settings: Look
+
+Theme colour, background brightness, fine-tune colours, your own background picture and font.
+
+![Settings Look](docs/guide/11-settings-look.png)
+
+### Settings: Behaviour
+
+Animations, always on top, window memory, hints, hotkeys that work in any program, and where saved clips go.
+
+![Settings Behaviour](docs/guide/12-settings-behaviour.png)
+
+### Bottom bar
+
+The mic output meter, the cable device to pick in Discord and games, license length, sign out and about.
+
+![Bottom bar](docs/guide/13-bottom-bar.png)
+
 ## Notes
 
 - Settings are stored under `HKEY_CURRENT_USER`.
@@ -78,4 +160,5 @@ Aizen is distributed under the MIT License. See [LICENSE](LICENSE).
 - شغّل البرنامج، الصق المفتاح، واضغط **Activate**.
 - اختر المايك والسماعات، وفي Discord أو اللعبة اختر (VB-Audio Virtual Cable) كجهاز إدخال.
 - لا يحتاج تثبيت، ولا يضيف نفسه لبدء التشغيل، ولا ينشئ مهام مجدولة.
+- شرح الواجهة بالصور: [Interface guide](#interface-guide)
 - سيرفر الديسكورد: https://discord.gg/x6
