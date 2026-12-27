@@ -79,7 +79,7 @@ Aizen is distributed under the [MIT License](LICENSE).
 - المتطلبات: Windows 10 أو 11 (64 بت)، ومايك، و[VB-Audio Virtual Cable](https://vb-audio.com/Cable/).
 - حمّل `Aizen.exe` من صفحة [Releases](https://github.com/klw-ee/Aizen-Audio/releases/latest).
 - شغّل البرنامج، والصق المفتاح، ثم اضغط **Activate**.
-- اختر المايك والسماعات، وفي Discord أو اللعبة اختر  (VB-Audio Virtual Cable)** كجهاز إدخال.
+- اختر المايك والسماعات، وفي Discord او اللعبة اختر (VB-Audio Virtual Cable) كجهاز إدخال.
 - لا يحتاج إلى تثبيت، ولا يضيف نفسه إلى بدء التشغيل، ولا ينشئ مهام مجدولة.
 - مرّر مؤشر الفأرة فوق أي عنصر لعرض تلميح قصير.
 - انضم إلى [سيرفر الديسكورد](https://discord.gg/x6).
