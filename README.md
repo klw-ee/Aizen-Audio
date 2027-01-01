@@ -69,7 +69,7 @@ Get-FileHash .\Aizen.exe -Algorithm SHA256
 
 ## License
 
-Aizen is distributed under the [MIT License](LICENSE).
+Aizen is a modified fork of [OctopusEAX](https://github.com/ALMASONYH/OctopusEAX), Copyright (c) 2026 Freemasonry, and is distributed under the [MIT License](LICENSE). Modifications Copyright (c) 2027 Aizen.
 
 ## بالعربية
 
