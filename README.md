@@ -69,7 +69,7 @@ Get-FileHash .\Aizen.exe -Algorithm SHA256
 
 ## License
 
-Aizen is a modified fork of [OctopusEAX](https://github.com/ALMASONYH/OctopusEAX), Copyright (c) 2026 Freemasonry, and is distributed under the [MIT License](LICENSE). Modifications Copyright (c) 2027 Aizen.
+Aizen is a modified fork of [OctopusEAX](https://github.com/ALMASONYH/OctopusEAX), Copyright (c) 2026 Freemasonry, and is distributed under the [MIT License](LICENSE). Modifications Copyright (c) 2026 Aizen.
 
 ## بالعربية
 
